@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gift for Amal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #f8e8ff, #ffe6f7);
+            color: #4a4a4a;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            width: 90%;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            margin: 20px;
+            text-align: center;
+        }
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3em;
+            color: #d4a5ff;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        .btn {
+            background: linear-gradient(135deg, #ffb3d9, #d4a5ff);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-size: 1.1em;
+            font-weight: 400;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+        }
+        .section {
+            display: none;
+        }
+        .active {
+            display: block;
+        }
+        .poem {
+            text-align: left;
+            max-width: 600px;
+            margin: 0 auto;
+            font-style: italic;
+        }
+        .poem h2 {
+            text-align: center;
+            color: #d4a5ff;
+        }
+        .special {
+            text-align: left;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .special h2 {
+            text-align: center;
+            color: #d4a5ff;
+        }
+        .message {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .message h2 {
+            color: #d4a5ff;
+        }
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+            }
+            .btn {
+                padding: 12px 20px;
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="home" class="section active">
+            <h1>This is for you, Amal 🌸</h1>
+            <p>I made this little website just for you.<br>
+            Every word here is written with care, to remind you how beautiful, kind, and special you are.<br>
+            Take your time, click around, and smile —<br>
+            From Oualid, with love.</p>
+            <div class="buttons">
+                <button class="btn" onclick="showSection('poems')">Poems</button>
+                <button class="btn" onclick="showSection('special')">Why You’re Special</button>
+                <button class="btn" onclick="showSection('message')">Final Message</button>
+            </div>
+        </div>
+
+        <div id="poems" class="section">
+            <h1>Poems for Amal</h1>
+            <div class="poem">
+                <h2>Beauty in Bloom</h2>
+                <p>In gardens of dreams, where petals softly fall,<br>
+                Your beauty blooms, enchanting one and all.<br>
+                Eyes like midnight stars, so deep and true,<br>
+                Hair like silk waves, in shades of midnight blue.<br>
+                Your smile, a sunrise, warms the coldest night,<br>
+                Amal, my dear, you're pure delight.</p>
+            </div>
+            <div class="poem">
+                <h2>Kindness Eternal</h2>
+                <p>With a heart so gentle, and words so kind,<br>
+                You touch the souls of those left behind.<br>
+                In every gesture, a light so bright,<br>
+                Guiding the lost through the darkest night.<br>
+                Your kindness flows like a gentle stream,<br>
+                Amal, in my dreams, you're the sweetest dream.</p>
+            </div>
+            <button class="btn" onclick="showSection('home')">Back to Home</button>
+        </div>
+
+        <div id="special" class="section">
+            <h1>Why You’re Special</h1>
+            <div class="special">
+                <h2>Your Unique Glow</h2>
+                <p>And what makes you special, Amal, what truly makes you special is your kindness.<br>
+                It shows in the way you speak, the way you listen, and the way you treat others with care. Your gentle personality has a quiet strength that makes people feel comfortable around you.<br>
+                Your big black eyes are full of warmth and depth, like they hold a calm understanding of the world. Your black hair and fair glow only add to your beauty, but what really stands out is your heart.<br>
+                You bring joy without trying, and you make moments feel lighter just by being there. You are rare, Amal, and I’m genuinely grateful to know you.</p>
+            </div>
+            <button class="btn" onclick="showSection('home')">Back to Home</button>
+        </div>
+
+        <div id="message" class="section">
+            <h1>Final Message</h1>
+            <div class="message">
+                <h2>From My Heart to Yours</h2>
+                <p>This is my small gift to you, Amal.<br>
+                From Oualid, with all my heart. 🌸</p>
+            </div>
+            <button class="btn" onclick="showSection('home')">Back to Home</button>
+        </div>
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => section.classList.remove('active'));
+            // Show the selected section
+            document.getElementById(sectionId).classList.add('active');
+        }
+    </script>
+</body>
